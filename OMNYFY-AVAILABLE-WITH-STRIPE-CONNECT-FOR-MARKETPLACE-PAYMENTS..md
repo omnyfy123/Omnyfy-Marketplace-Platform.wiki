@@ -34,5 +34,5 @@ It’s important to note that you can only have one bank account attached to eac
 
 In all other cases, Stripe will automatically convert the currency into your Settlement Currency (example in Australia, all currencies are converted into AUD.)
 
-**Get more information visit us:- ** [https://omnyfy.com/end-to-end-marketplace-payments-management-with-stripe/](https://omnyfy.com/end-to-end-marketplace-payments-management-with-stripe/)
+Get more information visit us:-  [https://omnyfy.com/end-to-end-marketplace-payments-management-with-stripe/](https://omnyfy.com/end-to-end-marketplace-payments-management-with-stripe/)
 
